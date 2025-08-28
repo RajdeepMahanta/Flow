@@ -16,3 +16,6 @@ local.properties
 
 # Service account keys
 backend/service-account-key.json
+
+# Google services config
+app/google-services.json
