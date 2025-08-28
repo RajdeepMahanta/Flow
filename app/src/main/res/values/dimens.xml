@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base spacing units -->
+    <dimen name="spacing_micro">2dp</dimen>
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+    <dimen name="spacing_xxlarge">48dp</dimen>
+    <dimen name="spacing_xxxlarge">64dp</dimen>
+
+    <!-- Margins -->
+    <dimen name="margin_micro">2dp</dimen>
+    <dimen name="margin_tiny">4dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_xlarge">32dp</dimen>
+    <dimen name="margin_xxlarge">48dp</dimen>
+
+    <!-- Padding -->
+    <dimen name="padding_micro">2dp</dimen>
+    <dimen name="padding_tiny">4dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_xlarge">32dp</dimen>
+    <dimen name="padding_xxlarge">48dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_micro">10sp</dimen>
+    <dimen name="text_size_tiny">12sp</dimen>
+    <dimen name="text_size_small">14sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_xlarge">20sp</dimen>
+    <dimen name="text_size_xxlarge">24sp</dimen>
+    <dimen name="text_size_xxxlarge">28sp</dimen>
+    <dimen name="text_size_heading">32sp</dimen>
+    <dimen name="text_size_title">36sp</dimen>
+
+    <!-- Icon Sizes -->
+    <dimen name="icon_size_micro">12dp</dimen>
+    <dimen name="icon_size_tiny">16dp</dimen>
+    <dimen name="icon_size_small">24dp</dimen>
+    <dimen name="icon_size_medium">32dp</dimen>
+    <dimen name="icon_size_large">48dp</dimen>
+    <dimen name="icon_size_xlarge">64dp</dimen>
+    <dimen name="icon_size_xxlarge">96dp</dimen>
+
+    <!-- Avatar Sizes -->
+    <dimen name="avatar_size_tiny">24dp</dimen>
+    <dimen name="avatar_size_small">32dp</dimen>
+    <dimen name="avatar_size_medium">48dp</dimen>
+    <dimen name="avatar_size_large">64dp</dimen>
+    <dimen name="avatar_size_xlarge">96dp</dimen>
+    <dimen name="avatar_size_xxlarge">128dp</dimen>
+    <dimen name="avatar_size_profile">200dp</dimen>
+
+    <!-- Server Icon Sizes -->
+    <dimen name="server_icon_size_small">32dp</dimen>
+    <dimen name="server_icon_size_medium">48dp</dimen>
+    <dimen name="server_icon_size_large">64dp</dimen>
+    <dimen name="server_icon_size_xlarge">96dp</dimen>
+    <dimen name="server_icon_size_detail">128dp</dimen>
+
+    <!-- Button Dimensions -->
+    <dimen name="button_height_small">36dp</dimen>
+    <dimen name="button_height_medium">48dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+    <dimen name="button_width_small">80dp</dimen>
+    <dimen name="button_width_medium">120dp</dimen>
+    <dimen name="button_width_large">160dp</dimen>
+    <dimen name="button_corner_radius">8dp</dimen>
+    <dimen name="button_corner_radius_small">4dp</dimen>
+    <dimen name="button_corner_radius_large">12dp</dimen>
+
+    <!-- Input Field Dimensions -->
+    <dimen name="input_field_height">48dp</dimen>
+    <dimen name="input_field_height_large">56dp</dimen>
+    <dimen name="input_field_height_multiline">120dp</dimen>
+    <dimen name="input_field_corner_radius">8dp</dimen>
+    <dimen name="input_field_padding_horizontal">16dp</dimen>
+    <dimen name="input_field_padding_vertical">12dp</dimen>
+
+    <!-- Card Dimensions -->
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_corner_radius_small">4dp</dimen>
+    <dimen name="card_corner_radius_large">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_elevation_small">2dp</dimen>
+    <dimen name="card_elevation_large">8dp</dimen>
+
+    <!-- Message Dimensions -->
+    <dimen name="message_item_padding">12dp</dimen>
+    <dimen name="message_item_margin">4dp</dimen>
+    <dimen name="message_bubble_padding">12dp</dimen>
+    <dimen name="message_bubble_corner_radius">18dp</dimen>
+    <dimen name="message_bubble_corner_radius_small">8dp</dimen>
+    <dimen name="message_timestamp_text_size">11sp</dimen>
+    <dimen name="message_author_text_size">13sp</dimen>
+    <dimen name="message_content_text_size">15sp</dimen>
+    <dimen name="message_attachment_size">200dp</dimen>
+    <dimen name="message_attachment_corner_radius">8dp</dimen>
+
+    <!-- Channel List Dimensions -->
+    <dimen name="channel_item_height">48dp</dimen>
+    <dimen name="channel_item_padding">16dp</dimen>
+    <dimen name="channel_icon_size">20dp</dimen>
+    <dimen name="channel_text_size">16sp</dimen>
+    <dimen name="channel_divider_height">1dp</dimen>
+
+    <!-- Server List Dimensions -->
+    <dimen name="server_item_size">56dp</dimen>
+    <dimen name="server_item_margin">8dp</dimen>
+    <dimen name="server_item_corner_radius">16dp</dimen>
+    <dimen name="server_item_corner_radius_selected">8dp</dimen>
+    <dimen name="server_indicator_width">4dp</dimen>
+    <dimen name="server_indicator_height">20dp</dimen>
+    <dimen name="server_indicator_corner_radius">2dp</dimen>
+
+    <!-- Navigation Dimensions -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+    <dimen name="top_app_bar_height">56dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="tab_height">48dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_size_mini">40dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Drawer Dimensions -->
+    <dimen name="drawer_width">280dp</dimen>
+    <dimen name="drawer_header_height">164dp</dimen>
+    <dimen name="drawer_item_height">48dp</dimen>
+    <dimen name="drawer_item_padding">16dp</dimen>
+
+    <!-- Dialog Dimensions -->
+    <dimen name="dialog_corner_radius">8dp</dimen>
+    <dimen name="dialog_padding">24dp</dimen>
+    <dimen name="dialog_button_height">36dp</dimen>
+    <dimen name="dialog_button_padding">16dp</dimen>
+    <dimen name="dialog_title_text_size">20sp</dimen>
+    <dimen name="dialog_content_text_size">16sp</dimen>
+
+    <!-- Bottom Sheet Dimensions -->
+    <dimen name="bottom_sheet_corner_radius">16dp</dimen>
+    <dimen name="bottom_sheet_handle_width">32dp</dimen>
+    <dimen name="bottom_sheet_handle_height">4dp</dimen>
+    <dimen name="bottom_sheet_handle_margin">8dp</dimen>
+
+    <!-- Voice/Video Call Dimensions -->
+    <dimen name="voice_participant_size">64dp</dimen>
+    <dimen name="voice_participant_margin">8dp</dimen>
+    <dimen name="voice_control_button_size">48dp</dimen>
+    <dimen name="voice_control_button_margin">12dp</dimen>
+    <dimen name="video_participant_corner_radius">8dp</dimen>
+    <dimen name="video_control_bar_height">72dp</dimen>
+    <dimen name="video_control_button_size">56dp</dimen>
+
+    <!-- Profile Dimensions -->
+    <dimen name="profile_header_height">200dp</dimen>
+    <dimen name="profile_avatar_size">120dp</dimen>
+    <dimen name="profile_section_padding">16dp</dimen>
+    <dimen name="profile_item_height">56dp</dimen>
+    <dimen name="status_indicator_size">12dp</dimen>
+    <dimen name="status_indicator_border_width">2dp</dimen>
+
+    <!-- Loading and Empty State Dimensions -->
+    <dimen name="loading_indicator_size">48dp</dimen>
+    <dimen name="empty_state_image_size">120dp</dimen>
+    <dimen name="empty_state_text_size">16sp</dimen>
+    <dimen name="empty_state_title_size">20sp</dimen>
+
+    <!-- Attachment Dimensions -->
+    <dimen name="attachment_preview_size">80dp</dimen>
+    <dimen name="attachment_preview_corner_radius">8dp</dimen>
+    <dimen name="attachment_icon_size">24dp</dimen>
+    <dimen name="attachment_remove_button_size">20dp</dimen>
+
+    <!-- Reaction Dimensions -->
+    <dimen name="reaction_chip_height">24dp</dimen>
+    <dimen name="reaction_chip_corner_radius">12dp</dimen>
+    <dimen name="reaction_chip_padding">8dp</dimen>
+    <dimen name="reaction_emoji_size">16dp</dimen>
+    <dimen name="reaction_count_text_size">12sp</dimen>
+
+    <!-- Typing Indicator Dimensions -->
+    <dimen name="typing_indicator_height">24dp</dimen>
+    <dimen name="typing_indicator_padding">8dp</dimen>
+    <dimen name="typing_dot_size">4dp</dimen>
+    <dimen name="typing_dot_margin">2dp</dimen>
+
+    <!-- Search Dimensions -->
+    <dimen name="search_bar_height">48dp</dimen>
+    <dimen name="search_bar_corner_radius">24dp</dimen>
+    <dimen name="search_bar_padding">16dp</dimen>
+    <dimen name="search_icon_size">20dp</dimen>
+
+    <!-- Notification Dimensions -->
+    <dimen name="notification_dot_size">8dp</dimen>
+    <dimen name="notification_badge_size">16dp</dimen>
+    <dimen name="notification_badge_text_size">10sp</dimen>
+    <dimen name="notification_item_height">72dp</dimen>
+    <dimen name="notification_item_padding">16dp</dimen>
+
+    <!-- Splash Screen Dimensions -->
+    <dimen name="splash_logo_size">120dp</dimen>
+    <dimen name="splash_title_text_size">32sp</dimen>
+    <dimen name="splash_subtitle_text_size">16sp</dimen>
+
+    <!-- Auth Screen Dimensions -->
+    <dimen name="auth_logo_size">80dp</dimen>
+    <dimen name="auth_title_text_size">28sp</dimen>
+    <dimen name="auth_subtitle_text_size">16sp</dimen>
+    <dimen name="auth_form_spacing">16dp</dimen>
+    <dimen name="auth_button_spacing">12dp</dimen>
+    <dimen name="social_button_height">48dp</dimen>
+    <dimen name="social_button_icon_size">24dp</dimen>
+
+    <!-- Settings Dimensions -->
+    <dimen name="settings_section_padding">16dp</dimen>
+    <dimen name="settings_item_height">56dp</dimen>
+    <dimen name="settings_item_padding">16dp</dimen>
+    <dimen name="settings_icon_size">24dp</dimen>
+    <dimen name="settings_title_text_size">16sp</dimen>
+    <dimen name="settings_subtitle_text_size">14sp</dimen>
+    <dimen name="settings_section_header_text_size">14sp</dimen>
+
+    <!-- Divider Dimensions -->
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="divider_thickness">0.5dp</dimen>
+    <dimen name="section_divider_height">8dp</dimen>
+
+    <!-- Border Dimensions -->
+    <dimen name="border_width_thin">1dp</dimen>
+    <dimen name="border_width_medium">2dp</dimen>
+    <dimen name="border_width_thick">3dp</dimen>
+
+    <!-- Shadow Dimensions -->
+    <dimen name="shadow_radius_small">2dp</dimen>
+    <dimen name="shadow_radius_medium">4dp</dimen>
+    <dimen name="shadow_radius_large">8dp</dimen>
+
+    <!-- Screen Edge Margins -->
+    <dimen name="screen_edge_margin">16dp</dimen>
+    <dimen name="screen_edge_margin_large">24dp</dimen>
+    <dimen name="screen_edge_margin_small">8dp</dimen>
+
+    <!-- List Item Dimensions -->
+    <dimen name="list_item_height_small">48dp</dimen>
+    <dimen name="list_item_height_medium">56dp</dimen>
+    <dimen name="list_item_height_large">72dp</dimen>
+    <dimen name="list_item_padding_horizontal">16dp</dimen>
+    <dimen name="list_item_padding_vertical">8dp</dimen>
+
+    <!-- Chip Dimensions -->
+    <dimen name="chip_height">32dp</dimen>
+    <dimen name="chip_corner_radius">16dp</dimen>
+    <dimen name="chip_padding_horizontal">12dp</dimen>
+    <dimen name="chip_icon_size">18dp</dimen>
+    <dimen name="chip_text_size">14sp</dimen>
+
+    <!-- Progress Bar Dimensions -->
+    <dimen name="progress_bar_height">4dp</dimen>
+    <dimen name="progress_bar_height_thick">8dp</dimen>
+    <dimen name="progress_bar_corner_radius">2dp</dimen>
+
+    <!-- Minimum Touch Target -->
+    <dimen name="min_touch_target_size">48dp</dimen>
+    <dimen name="min_touch_target_size_small">44dp</dimen>
+
+    <!-- Grid Spacing -->
+    <dimen name="grid_spacing_small">4dp</dimen>
+    <dimen name="grid_spacing_medium">8dp</dimen>
+    <dimen name="grid_spacing_large">16dp</dimen>
+
+    <!-- Animation Dimensions -->
+    <dimen name="animation_translate_distance">16dp</dimen>
+    <dimen name="animation_scale_factor">0.1</dimen>
+    <dimen name="ripple_radius">24dp</dimen>
+
+    <!-- Toolbar Icon Dimensions -->
+    <dimen name="toolbar_icon_size">24dp</dimen>
+    <dimen name="toolbar_icon_padding">12dp</dimen>
+    <dimen name="toolbar_title_text_size">20sp</dimen>
+    <dimen name="toolbar_subtitle_text_size">16sp</dimen>
+
+    <!-- Landscape/Tablet Specific -->
+    <dimen name="tablet_margin">32dp</dimen>
+    <dimen name="tablet_content_width">720dp</dimen>
+    <dimen name="landscape_side_margin">48dp</dimen>
+</resources>

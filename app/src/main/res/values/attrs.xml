@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="flowPrimaryColor" format="color"/>
+    <attr name="flowSecondaryColor" format="color"/>
+    <attr name="flowBackgroundColor" format="color"/>
+    <attr name="flowSurfaceColor" format="color"/>
+    <attr name="flowTextColor" format="color"/>
+    <attr name="flowTextColorSecondary" format="color"/>
+</resources>

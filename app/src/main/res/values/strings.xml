@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Flow</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="username">Username</string>
+    <string name="display_name">Display Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_with_facebook">Sign in with Facebook</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+
+    <!-- Validation Messages -->
+    <string name="email_required">Email is required</string>
+    <string name="invalid_email">Please enter a valid email</string>
+    <string name="password_required">Password is required</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="passwords_dont_match">Passwords don\'t match</string>
+    <string name="username_required">Username is required</string>
+    <string name="username_too_short">Username must be at least 3 characters</string>
+    <string name="display_name_required">Display name is required</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="servers">Servers</string>
+    <string name="friends">Friends</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="create">Create</string>
+    <string name="join">Join</string>
+    <string name="leave">Leave</string>
+
+    <!-- Server Related -->
+    <string name="server_name">Server Name</string>
+    <string name="server_description">Server Description</string>
+    <string name="create_server">Create Server</string>
+    <string name="join_server">Join Server</string>
+    <string name="server_settings">Server Settings</string>
+    <string name="server_members">Members</string>
+    <string name="server_channels">Channels</string>
+    <string name="leave_server">Leave Server</string>
+    <string name="invite_code">Invite Code</string>
+    <string name="server_icon">Server Icon</string>
+    <string name="my_servers">My Servers</string>
+    <string name="public_servers">Public Servers</string>
+    <string name="server_invite">Server Invite</string>
+    <string name="copy_invite_link">Copy Invite Link</string>
+    <string name="server_created">Server created successfully</string>
+    <string name="server_joined">Joined server successfully</string>
+    <string name="server_left">Left server successfully</string>
+
+    <!-- Channel Related -->
+    <string name="channel_name">Channel Name</string>
+    <string name="channel_description">Channel Description</string>
+    <string name="create_channel">Create Channel</string>
+    <string name="text_channel">Text Channel</string>
+    <string name="voice_channel">Voice Channel</string>
+    <string name="video_channel">Video Channel</string>
+    <string name="channel_settings">Channel Settings</string>
+    <string name="delete_channel">Delete Channel</string>
+    <string name="channel_created">Channel created successfully</string>
+    <string name="channel_deleted">Channel deleted successfully</string>
+    <string name="general">general</string>
+    <string name="random">random</string>
+    <string name="announcements">announcements</string>
+
+    <!-- Messaging -->
+    <string name="type_message">Type a message...</string>
+    <string name="send_message">Send Message</string>
+    <string name="message_sent">Message sent</string>
+    <string name="message_deleted">Message deleted</string>
+    <string name="edit_message">Edit Message</string>
+    <string name="delete_message">Delete Message</string>
+    <string name="reply_to_message">Reply to Message</string>
+    <string name="copy_message">Copy Message</string>
+    <string name="pin_message">Pin Message</string>
+    <string name="unpin_message">Unpin Message</string>
+    <string name="react_to_message">React to Message</string>
+    <string name="message_reactions">Reactions</string>
+    <string name="typing">typing...</string>
+    <string name="several_people_typing">Several people are typing...</string>
+    <string name="is_typing">%s is typing...</string>
+    <string name="are_typing">%s are typing...</string>
+
+    <!-- File Attachments -->
+    <string name="attach_file">Attach File</string>
+    <string name="attachment">Attachment</string>
+    <string name="image">Image</string>
+    <string name="video">Video</string>
+    <string name="audio">Audio</string>
+    <string name="document">Document</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="file_manager">File Manager</string>
+    <string name="uploading">Uploading...</string>
+    <string name="upload_failed">Upload failed</string>
+    <string name="upload_successful">Upload successful</string>
+    <string name="download">Download</string>
+    <string name="downloading">Downloading...</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_successful">Download successful</string>
+
+    <!-- Voice & Video -->
+    <string name="join_voice">Join Voice</string>
+    <string name="leave_voice">Leave Voice</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="deafen">Deafen</string>
+    <string name="undeafen">Undeafen</string>
+    <string name="start_video">Start Video</string>
+    <string name="stop_video">Stop Video</string>
+    <string name="share_screen">Share Screen</string>
+    <string name="stop_sharing">Stop Sharing</string>
+    <string name="voice_connected">Connected to voice</string>
+    <string name="voice_disconnected">Disconnected from voice</string>
+    <string name="video_call">Video Call</string>
+    <string name="voice_call">Voice Call</string>
+    <string name="call_ended">Call ended</string>
+    <string name="incoming_call">Incoming call</string>
+    <string name="answer">Answer</string>
+    <string name="decline">Decline</string>
+    <string name="hang_up">Hang Up</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="status">Status</string>
+    <string name="custom_status">Custom Status</string>
+    <string name="online">Online</string>
+    <string name="idle">Idle</string>
+    <string name="do_not_disturb">Do Not Disturb</string>
+    <string name="invisible">Invisible</string>
+    <string name="offline">Offline</string>
+    <string name="about_me">About Me</string>
+    <string name="profile_updated">Profile updated successfully</string>
+    <string name="avatar_updated">Avatar updated successfully</string>
+
+    <!-- Friends -->
+    <string name="add_friend">Add Friend</string>
+    <string name="remove_friend">Remove Friend</string>
+    <string name="block_user">Block User</string>
+    <string name="unblock_user">Unblock User</string>
+    <string name="friend_request_sent">Friend request sent</string>
+    <string name="friend_request_received">Friend request received</string>
+    <string name="accept_friend_request">Accept Friend Request</string>
+    <string name="decline_friend_request">Decline Friend Request</string>
+    <string name="friend_added">Friend added successfully</string>
+    <string name="friend_removed">Friend removed successfully</string>
+    <string name="user_blocked">User blocked successfully</string>
+    <string name="user_unblocked">User unblocked successfully</string>
+    <string name="online_friends">Online Friends</string>
+    <string name="all_friends">All Friends</string>
+    <string name="pending_requests">Pending Requests</string>
+    <string name="blocked_users">Blocked Users</string>
+
+    <!-- Notifications -->
+    <string name="notifications">Notifications</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="disable_notifications">Disable Notifications</string>
+    <string name="mention_notifications">Mention Notifications</string>
+    <string name="dm_notifications">Direct Message Notifications</string>
+    <string name="server_notifications">Server Notifications</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="new_message">New message</string>
+    <string name="new_mention">New mention</string>
+    <string name="new_dm">New direct message</string>
+
+    <!-- Settings -->
+    <string name="appearance">Appearance</string>
+    <string name="theme">Theme</string>
+    <string name="light_theme">Light Theme</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="system_theme">System Theme</string>
+    <string name="language">Language</string>
+    <string name="privacy">Privacy</string>
+    <string name="security">Security</string>
+    <string name="data_usage">Data Usage</string>
+    <string name="storage">Storage</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="support">Support</string>
+    <string name="feedback">Feedback</string>
+    <string name="rate_app">Rate App</string>
+    <string name="share_app">Share App</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+
+    <!-- Error Messages -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_authentication">Authentication failed. Please try again.</string>
+    <string name="error_permission">Permission denied. Please grant required permissions.</string>
+    <string name="error_file_not_found">File not found.</string>
+    <string name="error_file_too_large">File is too large. Maximum size is %s.</string>
+    <string name="error_invalid_invite">Invalid invite code.</string>
+    <string name="error_server_full">Server is full. Cannot join.</string>
+    <string name="error_channel_not_found">Channel not found.</string>
+    <string name="error_user_not_found">User not found.</string>
+    <string name="error_insufficient_permissions">Insufficient permissions.</string>
+
+    <!-- Success Messages -->
+    <string name="success_generic">Operation completed successfully.</string>
+    <string name="success_saved">Changes saved successfully.</string>
+    <string name="success_uploaded">File uploaded successfully.</string>
+    <string name="success_downloaded">File downloaded successfully.</string>
+    <string name="success_copied">Copied to clipboard.</string>
+
+    <!-- Loading States -->
+    <string name="loading">Loading...</string>
+    <string name="loading_servers">Loading servers...</string>
+    <string name="loading_channels">Loading channels...</string>
+    <string name="loading_messages">Loading messages...</string>
+    <string name="loading_profile">Loading profile...</string>
+    <string name="loading_friends">Loading friends...</string>
+    <string name="connecting">Connecting...</string>
+    <string name="authenticating">Authenticating...</string>
+    <string name="syncing">Syncing...</string>
+
+    <!-- Empty States -->
+    <string name="no_servers">No servers found</string>
+    <string name="no_channels">No channels found</string>
+    <string name="no_messages">No messages yet</string>
+    <string name="no_friends">No friends yet</string>
+    <string name="no_notifications">No notifications</string>
+    <string name="no_search_results">No search results</string>
+    <string name="empty_chat">Start a conversation</string>
+
+    <!-- Actions -->
+    <string name="search">Search</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+    <string name="refresh">Refresh</string>
+    <string name="retry">Retry</string>
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+    <string name="paste">Paste</string>
+    <string name="select_all">Select All</string>
+    <string name="clear">Clear</string>
+    <string name="reset">Reset</string>
+    <string name="apply">Apply</string>
+    <string name="confirm">Confirm</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+
+    <!-- Time & Date -->
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="last_seen">Last seen</string>
+    <string name="online_now">Online now</string>
+    <string name="active_now">Active now</string>
+    <string name="minutes_ago">%d minutes ago</string>
+    <string name="hours_ago">%d hours ago</string>
+    <string name="days_ago">%d days ago</string>
+    <string name="weeks_ago">%d weeks ago</string>
+    <string name="months_ago">%d months ago</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera">Camera permission is required to take photos.</string>
+    <string name="permission_storage">Storage permission is required to access files.</string>
+    <string name="permission_microphone">Microphone permission is required for voice calls.</string>
+    <string name="permission_location">Location permission is required for this feature.</string>
+    <string name="permission_contacts">Contacts permission is required to find friends.</string>
+    <string name="permission_notification">Notification permission is required to receive notifications.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="permission_denied">Permission denied</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_avatar">User avatar</string>
+    <string name="content_description_server_icon">Server icon</string>
+    <string name="content_description_send_button">Send message</string>
+    <string name="content_description_attach_button">Attach file</string>
+    <string name="content_description_voice_button">Voice call</string>
+    <string name="content_description_video_button">Video call</string>
+    <string name="content_description_mute_button">Mute microphone</string>
+    <string name="content_description_camera_button">Turn on camera</string>
+    <string name="content_description_menu_button">Menu</string>
+    <string name="content_description_back_button">Go back</string>
+    <string name="content_description_close_button">Close</string>
+    <string name="content_description_more_options">More options</string>
+
+    <!-- Plurals -->
+    <plurals name="members_count">
+        <item quantity="one">%d member</item>
+        <item quantity="other">%d members</item>
+    </plurals>
+
+    <plurals name="messages_count">
+        <item quantity="one">%d message</item>
+        <item quantity="other">%d messages</item>
+    </plurals>
+
+    <plurals name="servers_count">
+        <item quantity="one">%d server</item>
+        <item quantity="other">%d servers</item>
+    </plurals>
+
+    <plurals name="channels_count">
+        <item quantity="one">%d channel</item>
+        <item quantity="other">%d channels</item>
+    </plurals>
+
+    <plurals name="friends_count">
+        <item quantity="one">%d friend</item>
+        <item quantity="other">%d friends</item>
+    </plurals>
+
+    <plurals name="notifications_count">
+        <item quantity="one">%d notification</item>
+        <item quantity="other">%d notifications</item>
+    </plurals>
+</resources>
